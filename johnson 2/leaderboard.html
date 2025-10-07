@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - BugTracker</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <div class="nav-brand">🐛 BugTracker</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <button id="backBtn" class="btn-secondary">Back to Dashboard</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="leaderboard-container">
+        <div class="leaderboard-header">
+            <h1>🏆 Tester Leaderboard</h1>
+            <p>Top bug hunters ranked by accepted bugs and severity</p>
+        </div>
+
+        <div class="leaderboard-filters">
+            <select id="timeFilter">
+                <option value="all">All Time</option>
+                <option value="month">This Month</option>
+                <option value="week">This Week</option>
+            </select>
+        </div>
+
+        <div class="podium">
+            <div class="podium-place second">
+                <div class="podium-avatar">🥈</div>
+                <div class="podium-info">
+                    <h3 id="second-name">-</h3>
+                    <p id="second-score">0 points</p>
+                </div>
+                <div class="podium-rank">2</div>
+            </div>
+            <div class="podium-place first">
+                <div class="podium-avatar">🥇</div>
+                <div class="podium-info">
+                    <h3 id="first-name">-</h3>
+                    <p id="first-score">0 points</p>
+                </div>
+                <div class="podium-rank">1</div>
+            </div>
+            <div class="podium-place third">
+                <div class="podium-avatar">🥉</div>
+                <div class="podium-info">
+                    <h3 id="third-name">-</h3>
+                    <p id="third-score">0 points</p>
+                </div>
+                <div class="podium-rank">3</div>
+            </div>
+        </div>
+
+        <div class="leaderboard-list">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Tester</th>
+                        <th>Bugs Found</th>
+                        <th>Critical</th>
+                        <th>High</th>
+                        <th>Medium</th>
+                        <th>Low</th>
+                        <th>Score</th>
+                        <th>Earnings</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboardBody">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/leaderboard.js"></script>
+</body>
+</html>
